@@ -3,7 +3,7 @@
 尚、環境構築の際、 **Windows 10 Home (64bit)** を使用して説明していきます。
 ***
 ## リンク
-1. **Github on Desktop のインストールとクローン作成**
+1. **[[GitHub Desktop のインストールとクローン作成|GitHubDesktop]]**
 1. **XAMPP のインストールと起動**
 1. **spigot.jarの作成と起動**
 1. **IntelliJ IDEA のインストールとビルド**
